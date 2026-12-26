@@ -28,9 +28,12 @@ def newline_format(list_usernames) -> str:
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("-f", "--file_path", help="path to file", required=True)
-    parser.add_argument("-o", "--output", help="Output to file")
+    parser = argparse.ArgumentParser(
+        prog="enumparse",
+        description="Tool for parsing kerbrute output"
+    )
+    parser.add_argument("-f", "--file_path", help="path to kerbrute log", required=True)
+    parser.add_argument("-o", "--output", help="Writes usernames to file instead of stdout")
     args = parser.parse_args()
     try:
         raw_text = get_text(args.file_path)

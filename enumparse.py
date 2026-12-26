@@ -45,7 +45,9 @@ def main():
     if args.output is not None and args.output != "":
         with open(args.output, "w") as file:
             file.write(newline_output + "\n")
-    print(newline_output)
+        print(f"{len(cleaned)} usernames written to {args.output}", file=sys.stderr)
+    else:
+        print(newline_output)
 
 
 if __name__ == "__main__":

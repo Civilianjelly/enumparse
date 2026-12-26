@@ -12,12 +12,19 @@ Kerbrute logs are noisy. I made this tool to simplify extracting important info,
 Requirements
 ----------
 
-Python 3.9+, standard library only, no dependencies 
+Python 3.9+, standard library only, no dependencies, pipx for installation
+
+Install
+----------
+
+```
+pipx install git+https://github.com/Civilianjelly/enumparse
+```
 
 Usage
 ----------
 
-To use it just run ```python enumparse.py -f kerbrute.log``` and it will print the valid usernames.
+To use it just run ```enumparse -f kerbrute.log``` and it will print the valid usernames.
 Use the ```-o users.txt``` flag to output to a file instead of printing then prints confirmation
 
 Example
@@ -34,7 +41,7 @@ Example
 2026/12/03 19:12:48 >  Done! Tested 500 usernames (4 valid) in 2.104 seconds
 ```
 
-**Command** ```python enumparse.py -f kerbrute.log```
+**Command** ```enumparse -f kerbrute.log```
 
 **Output**
 
@@ -57,7 +64,17 @@ Locked out accounts appear only as [!] lines in verbose output and so aren't ext
 Running tests
 ----------
 
-To run tests simply ```pip install pytest``` and run ```pytest```
+1. First clone the repo using ```git clone https://github.com/Civilianjelly/enumparse```
+
+2. Then ```cd enumparse```
+
+3. To create the virtual environment ```python3 -m venv .venv``` 
+
+4. To activate the virtual environment ```source .venv/bin/activate```
+
+5. ```pip install pytest``` 
+
+6. ```pytest```
 
 Intended use
 ----------

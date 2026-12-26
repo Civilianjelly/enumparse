@@ -2,6 +2,7 @@ import re
 import argparse
 import sys
 
+# \b is to catch any "VALID" matching inside a longer word (eg. "INVALID")
 kerbrute_pattern = r"\bVALID USERNAME:\s+([\w.-]+)@"
 
 
